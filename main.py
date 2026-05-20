@@ -1,11 +1,12 @@
 import sys
 from PyQt5.QtWidgets import QApplication
-from CalculatorWindow import CalculatorWindow
+from Launcher import Launcher
 
 def main():
     app = QApplication(sys.argv)
-    window = CalculatorWindow()
-    window.show()
+    app.setQuitOnLastWindowClosed(False)
+    launcher = Launcher()
+    launcher.show()
     sys.exit(app.exec_())
 
 
