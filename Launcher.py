@@ -11,12 +11,12 @@ class Launcher(QMainWindow):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("Launcher")
-        self.setGeometry(200, 200, 800, 400)
+        self.setGeometry(500, 300, 800, 400)
 
         # Центральный виджет
         central_widget = QWidget()
         self.setCentralWidget(central_widget)
-        central_widget.setGeometry(200, 200, 800, 400)
+        central_widget.setGeometry(500, 300, 800, 400)
 
         # Заголовок
         title_label = QLabel("Выберите программу для запуска", central_widget)
